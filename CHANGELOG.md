@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v2.0.0...career-ops-v2.0.0) (2026-12-16)
+
+
+### Bug Fixes
+
+* **ci-approve:** skip Copilot agent runs and stop failing the pass on a single 403 ([#8998](https://github.com/career-ops-hq/career-ops/issues/8998)) ([c07297e](https://github.com/career-ops-hq/career-ops/commit/c07297e41ca9f612fa5bcb4c990f80e02dd1c2fe))
+
 ## [2.0.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v1.41.0...career-ops-v2.0.0) (2026-12-16)
 
 
